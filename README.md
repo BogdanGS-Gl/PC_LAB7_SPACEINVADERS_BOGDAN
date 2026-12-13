@@ -33,6 +33,8 @@ more frequent enemy fire)
 
 tests done:
 context: X - completed and working || \ - not completed/partially working || X* - completed, with slight modifications.
+
+
 X Hold fire and confirm the cooldown, projectile capacity, and safe slot reuse.
 X Destroy enemies on the left and right edges and verify that the surviving formation controls turning.
 X Check that enemies descend once per edge contact and cannot repeatedly descend while touching the edge.
